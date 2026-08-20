@@ -1,17 +1,8 @@
-<table>
-<tr>
-<td width="130" valign="top">
+<div align="center">
 
-<img src="profile-stars.svg" width="120" alt="Ahsan Sikander" />
+# I'm Ahsan Sikander
 
-</td>
-<td valign="top">
-
-# Hi 👋, I'm Ahsan Sikander
-
-</td>
-</tr>
-</table>
+</div>
 
 ## 💫 About Me
 - 🔭 I'm currently working on **Data Science, AI, and AI Ethics & Governance projects**
@@ -47,5 +38,3 @@
 
 </div>
 
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
