@@ -1,8 +1,17 @@
-<div align="center">
+<table>
+<tr>
+<td width="130" valign="top">
+
+<img src="profile-stars.svg" width="120" alt="Ahsan Sikander" />
+
+</td>
+<td valign="top">
 
 # Hi 👋, I'm Ahsan Sikander
 
-</div>
+</td>
+</tr>
+</table>
 
 ## 💫 About Me
 - 🔭 I'm currently working on **Data Science, AI, and AI Ethics & Governance projects**
@@ -10,7 +19,6 @@
 - 👯 I'm looking to collaborate on **AI, Data Science, Open Source, and research projects**
 - 💬 Ask me about **Python, SQL, Data Science, Machine Learning, and AI Ethics**
 - 📫 How to reach me: [Email Me](mailto:ahsansikander210@gmail.com)
-- 😄 Pronouns: **He/Him**
 
 ## 🌐 Socials
 
@@ -39,3 +47,5 @@
 
 </div>
 
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
